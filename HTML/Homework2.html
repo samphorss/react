@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frontend Developer Portfolio</title>
+</head>
+<style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background: #fff;
+  color: #000;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 1.5rem;
+}
+
+nav a {
+  text-decoration: none;
+  color: #000;
+}
+
+.hero {
+  text-align: center;
+  padding: 2rem 0;
+  border-bottom: 2px solid #000;
+}
+
+.hero h1 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+main {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr 1fr;
+  border-bottom: 2px solid #000;
+  border-top: 2px solid #000;
+}
+
+main section {
+  padding: 1rem;
+  border-right: 1px solid #000;
+}
+
+main section:last-child {
+  border-right: none;
+}
+
+.projects ul, .education ul {
+  list-style: disc;
+  margin-left: 1.5rem;
+}
+
+.work article {
+  margin-bottom: 1rem;
+}
+
+.work a {
+  color: blue;
+  text-decoration: underline;
+}
+
+.reviews {
+  padding: 2rem 0;
+}
+
+.review-cards {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.card {
+  width: 250px;
+  padding: 1rem;
+  border: 1px solid #000;
+  border-radius: 40px;
+}
+
+.card span {
+  display: block;
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  color: gray;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+}
+</style>
+<body>
+  <header>
+   <div class="">your name</div>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Projects</a></li>
+        <li><a href="#">Articles</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Frontend Developer</h1>
+    <p>html only with proper layout, no styling</p>
+  </section>
+
+  <main>
+    <section class="projects">
+      <h2>Projects</h2>
+      <ul>
+        <li>HTML Only Portfolio</li>
+        <li>Calculator</li>
+        <li>Quiz App</li>
+        <li>Countdown Timer</li>
+        <li>Product Upcoming Page</li>
+      </ul>
+    </section>
+
+    <section class="work">
+      <h2>Work Experience</h2>
+      <article>
+        <h3>roadmap.sh</h3>
+        <p>Solved all the frontend projects</p>
+        <a href="#">Visit my Profile</a>
+      </article>
+      <article>
+        <h3>OpenSource Work</h3>
+        <p>Contributed to 50 opensource projects. Made my own projects with 200 GitHub Stars.</p>
+        <a href="#">Visit my GitHub Profile</a>
+      </article>
+    </section>
+
+    <section class="education">
+      <h2>Education</h2>
+      <p>Graduated with 3.76 out of 4 CGPA. Won Acme Hackathon. Organized 30 sessions.</p>
+      <h4>Courses I took:</h4>
+      <ul>
+        <li>Object Oriented Programming</li>
+        <li>Data Structures and Algorithms</li>
+        <li>Web Engineering</li>
+        <li>Artificial Intelligence</li>
+        <li>Human Computer Interaction</li>
+        <li>Computer Graphics</li>
+        <li>Database Management Systems</li>
+        <li>Distributed Database Systems</li>
+        <li>Discrete Mathematics</li>
+      </ul>
+    </section>
+  </main>
+
+  <section class="reviews">
+    <h2>Reviews from my Teachers</h2>
+    <div class="review-cards">
+      <div class="card">
+        <p>John doe was a brilliant student; always stood out with his assignments.</p>
+        <span>Jane Doe<br>Assistant Professor</span>
+      </div>
+      <div class="card">
+        <p>John doe was a brilliant student; always stood out with his assignments.</p>
+        <span>Jane Doe<br>Assistant Professor</span>
+      </div>
+      <div class="card">
+        <p>John doe was a brilliant student; always stood out with his assignments.</p>
+        <span>Jane Doe<br>Assistant Professor</span>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© all rights reserved 2025</p>
+  </footer>
+</body>
+</html>
+
+
